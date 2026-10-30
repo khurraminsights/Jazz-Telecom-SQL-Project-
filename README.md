@@ -53,7 +53,7 @@
 
 ## Analytics dashboard
 
-![Jazz Telecom Data Analysis Dashboard — supplied portfolio screenshot](assets/dashboard.png)
+<img width="1448" height="1086" alt="Jazz Telecom Data Insights Dashboard" src="https://github.com/user-attachments/assets/ce868d31-e14b-42ca-8353-8e77373dfb1c" />
 
 *Dashboard image supplied with the project. It presents ARPU, top customer revenue, gender-based comparisons, reported churn, usage and inactivity. Some chart labels and calculations require validation before the dashboard can be treated as a final, quality-assured report; see [Quality-assurance notes](#quality-assurance-notes).* 
 
