@@ -1,10 +1,21 @@
-# Customer Behavior & Revenue Optimization Analysis – Jazz Telecom (SQL Project)
+# Jazz Telecom · Customer churn and revenue
+
+This SQL study examines revenue per user, churn and plan changes. Separate customers who switched plans from customers who left before evaluating retention.
+
+[Portfolio](https://khurraminsights.github.io/Portfolio-/) · [Project index](https://github.com/khurraminsights/Portfolio-)
+
+## Project files
+
+- [Jazz_Telecom_Customers.sql](./Jazz_Telecom_Customers.sql)
+- [ChatGPT Image Jul 25, 2025, 01_08_05 AM.png](./ChatGPT%20Image%20Jul%2025%2C%202025%2C%2001_08_05%20AM.png)
+- [Dashboard image.png](./Dashboard%20image.png)
+- [Jazz Telecom SQL Data Analytics Portfolio Project.pdf](./Jazz%20Telecom%20SQL%20Data%20Analytics%20Portfolio%20Project.pdf)
+- [SCHEMA.PNG](./SCHEMA.PNG)
 
 <img width="1983" height="793" alt="Jazz Telecom Analytics Dashboard" src="https://github.com/user-attachments/assets/70083d78-d155-4d9a-84df-add7f8f3a985" />
 
 <div align="center">
 
-# Jazz Telecom | SQL Customer & Revenue Analytics
 
 ### Customer Intelligence · ARPU · Usage Trends · Churn Signals · Subscription Migration
 
@@ -243,7 +254,7 @@ Data Analyst | SQL Server | Excel | Power BI
 
 [![GitHub](https://img.shields.io/badge/GitHub-khurraminsights-181717?style=flat-square&logo=github)](https://github.com/khurraminsights)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/khurram-naveed-0083851aa/)
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:khurramnaveed4545@gmail.com)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:khurramnaveeddddd@gmail.com)
 
 ---
 
@@ -254,7 +265,3 @@ Data Analyst | SQL Server | Excel | Power BI
 *Independent learning and portfolio case study — not official Jazz Pakistan reporting.*
 
 </div>
-
-
-
-
